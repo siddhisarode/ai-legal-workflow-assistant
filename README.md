@@ -239,7 +239,7 @@ Frontend runs at: `http://localhost:5173`
 ---
 
 ## 🏗️ Built With
-
+- Python
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [React](https://react.dev/)
 - [MongoDB](https://www.mongodb.com/)
